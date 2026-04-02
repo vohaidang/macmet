@@ -1,8 +1,10 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/"
+    "/content/macmet/:/",
+    "/content/macmet/configuration:/.helix/config.json",
+    "/content/macmet/metadata:/metadata.json"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/macmet/"
   ]
 }
